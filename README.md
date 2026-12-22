@@ -1,10 +1,10 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aayushchouhan24/limitless-reign-mcp/master/docs/banner.png" alt="Limitless Reign MCP: turn any Discord.js bot into an MCP server" width="100%">
-</p>
-
 # Limitless Reign MCP
 
 ## AI-Powered Discord Bot Control | 280+ Tools | Works with Claude, ChatGPT, Cursor
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aayushchouhan24/limitless-reign-mcp/master/docs/banner.png" alt="Limitless Reign MCP: turn any Discord.js bot into an MCP server" width="100%">
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/npm/v/limitless-reign-mcp?style=for-the-badge&color=5865F2" alt="npm" />
